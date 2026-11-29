@@ -1,26 +1,21 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#ffffff">
 
     <title>شركة مدينا للاستثمار</title>
 
-    <link rel="icon" type="image/png"
-          href="https://i.postimg.cc/FRmdf78L/Gemini-Generated-Image-safpb5safpb5safp.png">
+    <!-- أيقونة المتصفح -->
+    <link rel="icon" type="image/png" href="https://i.postimg.cc/DzmqTrCX/logo2.png">
 
-    <link rel="apple-touch-icon"
-          href="https://i.postimg.cc/FRmdf78L/Gemini-Generated-Image-safpb5safpb5safp.png">
+    <!-- أيقونة Apple -->
+    <link rel="apple-touch-icon" href="https://i.postimg.cc/DzmqTrCX/logo2.png">
 
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
-          rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
 
     <style>
-
         * {
             box-sizing: border-box;
         }
@@ -55,6 +50,7 @@
             font-size: clamp(23px, 5vw, 32px);
             font-weight: 900;
             margin: 25px 0 12px;
+            line-height: 1.8;
         }
 
         .subtitle {
@@ -78,11 +74,7 @@
         .progress-bar {
             height: 100%;
             width: 0;
-            background: linear-gradient(
-                90deg,
-                #164b77,
-                #3988b8
-            );
+            background: linear-gradient(90deg, #164b77, #3988b8);
             border-radius: 20px;
             animation: loading 1.5s linear forwards;
         }
@@ -129,7 +121,6 @@
                 transform: translateY(0);
             }
         }
-
     </style>
 </head>
 
@@ -137,17 +128,17 @@
 
     <main class="splash">
 
+        <!-- شعار الشركة -->
         <img class="logo"
-             src="https://i.postimg.cc/FRmdf78L/Gemini-Generated-Image-safpb5safpb5safp.png"
-             alt="شركة مدينا للاستثمار">
+             src="https://i.postimg.cc/DzmqTrCX/logo2.png"
+             alt="شعار شركة مدينا للاستثمار">
 
         <h1>
             مرحبًا بك في شركة مدينا للاستثمار
         </h1>
 
         <div class="subtitle">
-            بوابتك الموحدة للأوامر والتكليفات
-            والمخاطبات والشؤون الإدارية
+            بوابتك الموحدة للأوامر والتكليفات والمخاطبات والشؤون الإدارية
         </div>
 
         <div class="progress-container">
@@ -171,17 +162,13 @@
     </footer>
 
     <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
 
-        document.getElementById("year").textContent =
-            new Date().getFullYear();
-
-        const targetURL =
-            "https://script.google.com/macros/s/AKfycby-jZDXogKzeJGDpbJSoIjqIaGjKUs4GV1jOpDtsfdXGMzPDop6XcJ9UAnW18ekFwtglA/exec";
+        const targetURL = "https://script.google.com/macros/s/AKfycby-jZDXogKzeJGDpbJSoIjqIaGjKUs4GV1jOpDtsfdXGMzPDop6XcJ9UAnW18ekFwtglA/exec";
 
         setTimeout(function () {
             window.location.replace(targetURL);
         }, 1500);
-
     </script>
 
 </body>
